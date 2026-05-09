@@ -1,7 +1,7 @@
 class BankAccount {
     readonly userId: number;
     name: string;
-    initialBalance: number;
+   private initialBalance: number;
 
     constructor (userId: number, name: string, initialBalance: number){
         this.userId = userId;
